@@ -1,6 +1,6 @@
 ---
 name: sigmaos-kernel-object-maintenance
-description: Maintain SigmaOS-kernel-object (system): kernel object component
+description: "Maintain SigmaOS-kernel-object (system): kernel object component"
 ---
 
 # SigmaOS-kernel-object Maintenance & Parity Skill
