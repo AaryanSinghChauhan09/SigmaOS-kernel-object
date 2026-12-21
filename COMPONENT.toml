@@ -7,7 +7,7 @@ description = "kernel-object multicall CLI - backend dispatch over system tools"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-kernel-object"]
 depends_on = []
 
 [maturity]
