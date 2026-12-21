@@ -3,7 +3,7 @@ name = "SigmaOS-kernel-object"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "kernel object component"
+description = "kernel-object multicall CLI - backend dispatch over system tools"
 upstream = []
 
 [contract]
