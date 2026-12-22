@@ -1,6 +1,6 @@
 # SigmaOS-kernel-object
 
-- **Description:** kernel object component
+- **Description:** kernel-object multicall CLI - backend dispatch over system tools
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 3 source file(s), ~671 non-empty LOC
 - **Tests:** `tests/` present
