@@ -3,7 +3,7 @@ name = "SigmaOS-kernel-object"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS kernel-object component - backend dispatch"
+description = "kernel-object multicall CLI - backend dispatch over system tools"
 
 [lib]
 name = "kernel_object"
