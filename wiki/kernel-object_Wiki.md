@@ -4,7 +4,7 @@ kernel object component
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-kernel-object`
 - **Maturity:** Implemented
 - **Language:** rust
 
